@@ -1,0 +1,309 @@
+FREE STYLIZED CAR – DOCUMENTATION
+PolyOne Studio
+
+1. OVERVIEW
+
+Thank you for downloading the Free Stylized Car by PolyOne Studio.
+
+This package includes a stylized low-poly sports car designed for games, prototypes, racing projects, mobile games, and real-time 3D applications.
+
+The package also includes a lightweight Wheel Movement Controller that allows the wheels to rotate automatically without requiring animation clips.
+
+FEATURES
+
+- Stylized low-poly sports car
+- Game-ready vehicle model
+- Optimized for real-time projects
+- Easy to customize
+- Automatic wheel rotation
+- No wheel animation clips required
+- Supports Edit Mode preview
+- Supports Play Mode
+- Customizable rotation speed
+- Reverse rotation option
+- X, Y, and Z rotation axis support
+
+
+2. PACKAGE CONTENTS
+
+After importing the package, you will find the following main folders:
+
+Free Stylized Car
+├── Models
+├── Materials
+├── Textures
+├── Prefabs
+├── Scripts
+└── Documentation
+
+Folder names may vary depending on the package version.
+
+
+3. QUICK SETUP
+
+The easiest way to use the vehicle is to use the included prefab.
+
+Step 1 – Find the Car Prefab
+
+Open the Prefabs folder and locate the car prefab. Drag it into your scene.
+
+Step 2 – Select the Car
+
+Select the vehicle GameObject in the Hierarchy.
+
+Step 3 – Add the Wheel Controller
+
+If the controller is not already included in the prefab:
+
+1. Select the car GameObject.
+2. Click Add Component.
+3. Search for "Wheel Movement Controller".
+4. Add the component.
+
+
+4. WHEEL MOVEMENT CONTROLLER
+
+The Wheel Movement Controller allows you to rotate vehicle wheels automatically without creating or importing animation clips.
+
+This is useful for:
+
+- Racing games
+- Driving games
+- Vehicle previews
+- Mobile games
+- Game prototypes
+- Showcase scenes
+
+The system is lightweight and uses Unity's Transform.Rotate() function.
+
+
+5. ASSIGNING WHEEL TRANSFORMS
+
+After adding the component, you will see:
+
+Wheel Transforms
+    Element 0
+    Element 1
+
+This list contains the wheel objects that should rotate.
+
+Step 1
+
+Set the Size of the list to match the number of wheels you want to rotate.
+
+For example:
+
+Size: 2
+
+Then assign:
+
+Element 0 → Front Wheel
+Element 1 → Rear Wheel
+
+You can add more wheels if your vehicle has additional wheel objects.
+
+IMPORTANT
+
+Make sure you assign the actual wheel Transform objects, not the entire car object.
+
+
+6. VALUE
+
+The Value parameter controls the wheel rotation speed.
+
+Example:
+
+Value: 100
+
+Higher values produce faster wheel rotation.
+
+Example values:
+
+100  → Slow
+300  → Medium
+500  → Fast
+800  → Very Fast
+
+The appropriate value depends on the scale and movement speed of your vehicle.
+
+
+7. REVERSE
+
+The Reverse option changes the direction of wheel rotation.
+
+Reverse = Enabled
+or
+Reverse = Disabled
+
+If the wheels rotate in the wrong direction, simply toggle this option.
+
+You do not need to modify the script.
+
+
+8. IS PLAY
+
+The Is Play option enables or disables automatic wheel rotation.
+
+Is Play = Enabled
+
+When enabled, the wheels rotate automatically.
+
+When disabled, the controller stops rotating the wheels.
+
+This is useful when you want to temporarily disable the effect without removing the component.
+
+
+9. ROTATION AXIS
+
+The Axis option determines which local axis is used for wheel rotation.
+
+Available options:
+
+X
+Y
+Z
+
+X Axis
+
+Use this when your wheel is oriented so that its rotation axis is the local X axis.
+
+Y Axis
+
+Use this when the wheel's rotation axis is the local Y axis.
+
+Z Axis
+
+Use this when the wheel's rotation axis is the local Z axis.
+
+If the wheel does not rotate correctly, try changing the Axis between X, Y, and Z until the wheel rotates around the correct direction.
+
+
+10. EDIT MODE PREVIEW
+
+The controller supports Unity Edit Mode.
+
+This means you can see the wheels rotating directly in the Unity Editor without entering Play Mode.
+
+The wheel rotation is not an animation clip. The script calculates and applies the rotation automatically.
+
+
+11. PLAY MODE
+
+When you enter Play Mode, the controller continues to rotate the assigned wheels automatically.
+
+Simply press Play.
+
+The wheel rotation will be active as long as:
+
+Is Play = Enabled
+
+
+12. RECOMMENDED SETUP
+
+For the included vehicle, a basic setup may look like:
+
+Wheel Transforms
+    Element 0 → Front Wheel
+    Element 1 → Rear Wheel
+
+Value → 500
+Reverse → Enabled
+Is Play → Enabled
+Axis → X
+
+Your exact settings may need to be adjusted depending on the orientation and scale of your vehicle.
+
+
+13. TROUBLESHOOTING
+
+Wheels are not rotating
+
+Check the following:
+
+1. Is Play
+Make sure Is Play is enabled.
+
+2. Wheel Transforms
+Make sure the wheel objects have been assigned to the list.
+
+3. Value
+Make sure Value is greater than 0.
+
+4. Rotation Axis
+Try another axis: X, Y, or Z.
+
+
+Wheels rotate in the wrong direction
+
+Enable or disable Reverse. This changes the rotation direction without modifying the script.
+
+
+Wheels rotate around the wrong axis
+
+Change Axis between X, Y, and Z.
+
+Also check the local rotation/orientation of your wheel GameObject.
+
+
+14. USING THE CAR IN YOUR OWN PROJECT
+
+You can use the included vehicle in your Unity projects according to the license included with this package.
+
+The model can be used for:
+
+- Game environments
+- Racing games
+- Driving games
+- Mobile games
+- Prototypes
+- Educational projects
+- Visualization
+- Cinematics
+- Game development tests
+
+For redistribution or commercial usage, please refer to the License included with the package.
+
+
+15. SCRIPT INFORMATION
+
+The package includes:
+
+WheelMovementController.cs
+
+The script is designed to provide a simple automatic wheel rotation system without requiring animation assets.
+
+MAIN CONTROLS
+
+Wheel Transforms – Wheels that will rotate
+Value – Rotation speed
+Reverse – Changes rotation direction
+Is Play – Enables/disables rotation
+Axis – Selects rotation axis
+
+
+16. PERFORMANCE
+
+The controller is designed to be lightweight and suitable for real-time applications.
+
+It does not require:
+
+- Animator Controller
+- Animation Clips
+- Timeline
+- External plugins
+- Vehicle physics system
+
+The script simply applies rotation to the assigned wheel transforms.
+
+For projects with a large number of vehicles, consider enabling the controller only when the vehicle is visible or active.
+
+
+17. SUPPORT
+
+If you encounter any issues with the package, please make sure you have followed the setup instructions above.
+
+For additional support, please contact:
+
+PolyOne Studio
+
+Thank you for supporting PolyOne Studio and enjoy using the Free Stylized Car in your projects!
