@@ -18,7 +18,7 @@ public class PlayerInventory : MonoBehaviour
     
     public void RemoveItem(string itemID)
     {
-        collectedItems.remove(itemID);
+        collectedItems.Remove(itemID);
     }
 }
 

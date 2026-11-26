@@ -5,7 +5,7 @@ public class ItemSocket : MonoBehaviour, IInteractable
 {
     [Header("Settings of Obj")]
     [SerializeField] private string requiredItemID = "Fuse_01"; 
-    [SerializeField] private GameObject visualObjectImSocket; // Disabled fuse module inside the panel
+    [SerializeField] private GameObject visualObjectInSocket; // Disabled fuse module inside the panel
 
     [Header("Event after inserting")]
     public UnityEvent onItemPlaced; // turning ON the lights, opening the doors, sound, etc.
@@ -15,7 +15,7 @@ public class ItemSocket : MonoBehaviour, IInteractable
     private void Start()
     {
         if (visualObjectInSocket != null)
-            visualObjectInSocket.Setacrive(false);
+            visualObjectInSocket.SetActive(false);
     }
             
     public string GetPromtText()

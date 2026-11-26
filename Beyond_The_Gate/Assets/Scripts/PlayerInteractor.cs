@@ -26,9 +26,9 @@ public class PlayerInteractor : MonoBehaviour
         Ray ray = new Ray(playerCamera.transform.position, playerCamera.transform.forward);
         if (Physics.Raycast(ray, out RaycastHit hit, interactDistance, interactableLayer))
         {
-            if (hit.collider.TryGetComponent(out IInteracteble ineractable))
+            if (hit.collider.TryGetComponent(out IInteractable interactable))
             {
-                interacteble.Interact(inventory);
+                interactable.Interact(inventory);
             }
         }          
     }
