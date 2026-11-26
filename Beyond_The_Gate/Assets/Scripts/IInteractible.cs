@@ -1,6 +1,6 @@
 
-public interface IInteractible
+public interface IInteractable 
 {
     string GetPromtText();
-    void Ineract(PlayerInventory player);
+    void Interact(PlayerInventory player);
 }

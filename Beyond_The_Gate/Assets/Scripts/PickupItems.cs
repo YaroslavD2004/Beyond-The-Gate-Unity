@@ -10,7 +10,7 @@ public class PickupItems : MonoBehaviour
     public void Interact(PlayerInventory player)
     {
         player.AddItem(itemID);
-        gameObject.SetActive(false);
+        gameObject.SetActive(false); // Hide the picked-up item from the scene
     }
 }
   
