@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PlayerInteractor : MonoBehaviour
 {
@@ -12,10 +13,10 @@ public class PlayerInteractor : MonoBehaviour
     {
         inventory = GetComponent<PlayerInventory>();
     }
-    
+
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.E))
+        if (Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame)
         {
             TryInteract();
         }
@@ -24,12 +25,21 @@ public class PlayerInteractor : MonoBehaviour
     private void TryInteract()
     {
         Ray ray = new Ray(playerCamera.transform.position, playerCamera.transform.forward);
+        Debug.DrawRay(ray.origin, ray.direction * interactDistance, Color.red, 2f);
+
         if (Physics.Raycast(ray, out RaycastHit hit, interactDistance, interactableLayer))
         {
+            Debug.Log($"Hit: {hit.collider.gameObject.name}");
+
             if (hit.collider.TryGetComponent(out IInteractable interactable))
             {
                 interactable.Interact(inventory);
             }
-        }          
+        }
+        else
+        {
+            Debug.Log("No interacteble object in range.");
+        }
     }
-}
+}   
+

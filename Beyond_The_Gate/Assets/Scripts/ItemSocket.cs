@@ -1,47 +1,77 @@
 using UnityEngine;
 using UnityEngine.Events;
+using System.Collections.Generic;
 
 public class ItemSocket : MonoBehaviour, IInteractable
 {
-    [Header("Settings of Obj")]
-    [SerializeField] private string requiredItemID = "Fuse_01"; 
-    [SerializeField] private GameObject visualObjectInSocket; // Disabled fuse module inside the panel
+    [System.Serializable]
+    public class SocketSlot
+    {
+        public string requiredItemID;
+        public GameObject visualObjectInSocket;
+        [HideInInspector] public bool isPlaced;
+    }
 
-    [Header("Event after inserting")]
-    public UnityEvent onItemPlaced; // turning ON the lights, opening the doors, sound, etc.
+    [Header("List of fuses for this panel")]
+    [SerializeField] private List<SocketSlot> slots = new List<SocketSlot>();
 
-    private bool isPlaced = false;
+    [Header("Event when ALL items are inserted")]
+    public UnityEvent onAllItemsPlaced;
 
     private void Start()
     {
-        if (visualObjectInSocket != null)
-            visualObjectInSocket.SetActive(false);
+        foreach (var slot in slots)
+        {
+            if (slot.visualObjectInSocket != null)
+                slot.visualObjectInSocket.SetActive(false);
+        }
     }
-            
+
     public string GetPromtText()
     {
-        if (isPlaced) return string.Empty;
-        return $"Press E to insert {requiredItemID}";
+        if (AreAllPlaced()) return string.Empty;
+        return "Press E to insert fuses";
     }
 
     public void Interact(PlayerInventory player)
     {
-        if (isPlaced) return;
+        if (AreAllPlaced()) return;
 
-        if (player.HasItem(requiredItemID))
+        bool placedAny = false;
+
+        foreach (var slot in slots)
         {
-            player.RemoveItem(requiredItemID);
-            isPlaced = true;
+            if (!slot.isPlaced && player.HasItem(slot.requiredItemID))
+            {
+                player.RemoveItem(slot.requiredItemID);
+                slot.isPlaced = true;
 
-            if (visualObjectInSocket != null)
-                visualObjectInSocket.SetActive(true); // A fuse appears in the panel
+                if (slot.visualObjectInSocket != null)
+                    slot.visualObjectInSocket.SetActive(true);
 
-            onItemPlaced.Invoke(); // Triggering subsequent logic
+                placedAny = true;
+                Debug.Log($"Inserted: {slot.requiredItemID}");
+            }
         }
-        else
+
+        if (!placedAny)
         {
-            Debug.Log($"You need {requiredItemID} to place here.");
+            Debug.Log("Required fuses are not in the inventory!");
         }
+        else if (AreAllPlaced())
+        {
+            Debug.Log("All fuses are inserted!");
+            onAllItemsPlaced?.Invoke();
+        }
+    }
+
+    private bool AreAllPlaced()
+    {
+        foreach (var slot in slots)
+        {
+            if (!slot.isPlaced) return false;
+        }
+        return true;
     }
 }
 
