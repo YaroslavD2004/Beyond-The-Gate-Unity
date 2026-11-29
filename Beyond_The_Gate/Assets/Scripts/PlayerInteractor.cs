@@ -31,7 +31,8 @@ public class PlayerInteractor : MonoBehaviour
         {
             Debug.Log($"Hit: {hit.collider.gameObject.name}");
 
-            if (hit.collider.TryGetComponent(out IInteractable interactable))
+            IInteractable interactable = hit.collider.GetComponentInParent<IInteractable>();
+            if (interactable != null)
             {
                 interactable.Interact(inventory);
             }
