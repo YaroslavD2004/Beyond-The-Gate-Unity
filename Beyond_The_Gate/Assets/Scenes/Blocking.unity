@@ -2040,7 +2040,19 @@ MonoBehaviour:
     isPlaced: 0
   onAllItemsPlaced:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1999835196}
+        m_TargetAssemblyTypeName: AnimatedDoor, Assembly-CSharp
+        m_MethodName: UnlockDoor
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!65 &144893284
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -31137,7 +31149,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8124510872303515503, guid: cffc0d97f180f3d4883fa9441e8367db, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 6.676
+      value: 6.787
       objectReference: {fileID: 0}
     - target: {fileID: 8124510872303515503, guid: cffc0d97f180f3d4883fa9441e8367db, type: 3}
       propertyPath: m_LocalPosition.z
@@ -34360,6 +34372,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1999835194}
+  - component: {fileID: 1999835195}
+  - component: {fileID: 1999835196}
   m_Layer: 0
   m_Name: DoorPivotPoint
   m_TagString: Untagged
@@ -34375,14 +34389,50 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1999835193}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.000000018139174, y: 0.7659911, z: 0.00000010149655, w: -0.6428512}
-  m_LocalPosition: {x: -117.898, y: 9.406, z: 27.756}
+  m_LocalRotation: {x: 0, y: 0.7071068, z: -0, w: -0.7071068}
+  m_LocalPosition: {x: -117.813, y: 9.406, z: 27.709}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 7272638916567198853}
   m_Father: {fileID: 543450652806950337}
-  m_LocalEulerAnglesHint: {x: 0, y: 260.01, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 270, z: 0}
+--- !u!95 &1999835195
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1999835193}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 22edf467a55ab144db0f367d4271f680, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1999835196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1999835193}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13fbecda8f61b7f4e8e3f231913bdce4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnimatedDoor
+  doorAnimator: {fileID: 1999835195}
+  openTriggerName: Open
 --- !u!1001 &2000129267
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -39746,6 +39796,7 @@ GameObject:
   - component: {fileID: 8103695659175705163}
   - component: {fileID: 8918280150987032822}
   - component: {fileID: 732091953}
+  - component: {fileID: 8918280150987032823}
   m_Layer: 0
   m_Name: Door
   m_TagString: Untagged
@@ -50632,8 +50683,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1155298510991300807}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.000000096486396, y: -0.77459764, z: -0.000000036343913, w: -0.6324544}
-  m_LocalPosition: {x: -0.020934524, y: 0.2930002, z: 0.14306833}
+  m_LocalRotation: {x: 0.00000004092899, y: -0.7085348, z: 0.000000022009878, w: -0.7056759}
+  m_LocalPosition: {x: -0.006017656, y: 0.29300022, z: 0.23614505}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -50652,7 +50703,7 @@ Transform:
   - {fileID: 460299532324826623}
   - {fileID: 5580940371371254954}
   m_Father: {fileID: 1999835194}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 100.222, z: 0}
 --- !u!4 &7315220054823817686
 Transform:
   m_ObjectHideFlags: 0
@@ -54596,6 +54647,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!95 &8918280150987032823
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1155298510991300807}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 288b0e5fbe2689d4e94efbe391edbf66, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!33 &8936853738376825096
 MeshFilter:
   m_ObjectHideFlags: 0
