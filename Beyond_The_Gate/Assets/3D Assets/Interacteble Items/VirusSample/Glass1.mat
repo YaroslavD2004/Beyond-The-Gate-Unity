@@ -23,29 +23,41 @@ Material:
   m_Name: Glass1
   m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
   m_Parent: {fileID: 2100000, guid: 164db60ec72ef384fa576c8473beda1e, type: 2}
-  m_ModifiedSerializedProperties: 18
-  m_ValidKeywords: []
+  m_ModifiedSerializedProperties: 26
+  m_ValidKeywords:
+  - _ALPHAPREMULTIPLY_ON
+  - _SURFACE_TYPE_TRANSPARENT
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: 2000
+  m_DoubleSidedGI: 1
+  m_CustomRenderQueue: 3000
   stringTagMap:
-    RenderType: Opaque
+    RenderType: Transparent
   disabledShaderPasses:
   - MOTIONVECTORS
+  - DepthOnly
+  - SHADOWCASTER
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs: []
     m_Ints: []
     m_Floats:
-    - _Cutoff: 0.536
+    - _AlphaClip: 0
+    - _BlendModePreserveSpecular: 1
+    - _Cull: 0
+    - _Cutoff: 0.398
+    - _DstBlend: 10
+    - _DstBlendAlpha: 10
     - _Metallic: 0
-    - _Smoothness: 0.531
+    - _Smoothness: 0.856
+    - _SrcBlend: 1
+    - _Surface: 1
+    - _ZWrite: 0
     m_Colors:
-    - _BaseColor: {r: 0.694361, g: 0.6180314, b: 0.6180314, a: 1}
-    - _Color: {r: 0.694361, g: 0.6180314, b: 0.6180314, a: 1}
+    - _BaseColor: {r: 0, g: 1, b: 0.10881442, a: 0.13725491}
+    - _Color: {r: 0, g: 1, b: 0.108814396, a: 0.13725491}
     - _EmissionColor: {r: 0.18447503, g: 0.18447503, b: 0.18447503, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
