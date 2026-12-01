@@ -107,7 +107,7 @@ public class SafeKeypad : MonoBehaviour, IInteractable
         else
         {
             currentInput = "";
-            if (displayText != null) displayText.text = "ERROR";
+            if (displayText != null) displayText.text = "ERR";
         }
     }
 
