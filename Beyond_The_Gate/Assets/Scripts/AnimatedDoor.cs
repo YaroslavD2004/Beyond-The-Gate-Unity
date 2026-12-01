@@ -1,9 +1,14 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class AnimatedDoor : MonoBehaviour, IInteractable
 {
     [SerializeField] private Animator doorAnimator;
     [SerializeField] private string openTriggerName = "Open";
+    [SerializeField] private string promptText = "Press E to open the door";
+
+    [Header("Open-door event")]
+    public UnityEvent onDoorOpened;
 
     private bool isUnlocked = false;
     private bool isOpened = false;
@@ -38,6 +43,9 @@ public class AnimatedDoor : MonoBehaviour, IInteractable
 
         isOpened = true;
         if (doorAnimator != null)
+        {
             doorAnimator.SetTrigger(openTriggerName);
+        }
+        onDoorOpened?.Invoke();
     }
 }
