@@ -13,9 +13,43 @@ MonoBehaviour:
   m_Name: 01_Intro_Radio
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
   lines:
-  - speakerName: 
-    subtitleText: 
-  - speakerName: 
-    subtitleText: 
-  - speakerName: 
-    subtitleText: 
+  - speakerName: Dr.Elizabeth
+    subtitleText: Heyyyy !!! Is anyone there!?
+  - speakerName: Alex
+    subtitleText: Hey, what the hell is going on here, who are you?
+  - speakerName: Dr.Elizabeth
+    subtitleText: "\u2026.. "
+  - speakerName: Dr.Elizabeth
+    subtitleText: Oh, I didn't even expect anyone to get in touch! My name is Elizabeth.
+      I am a scientist working on a very secret project.
+  - speakerName: Dr.Elizabeth
+    subtitleText: "And as for what's happening here... Uhhh, well, how can I say
+      \u2014 in short, it's a complete disaster! An unknown anomalous ejection occurred,
+      and we had to evacuate. Well... to those who managed."
+  - speakerName: Dr.Elizabeth
+    subtitleText: And what is your name, stranger?
+  - speakerName: Alex
+    subtitleText: I'm Alex.
+  - speakerName: Dr.Elizabeth
+    subtitleText: I have a suggestion for you, Alex, if you want to survive this
+      madness!
+  - speakerName: Alex
+    subtitleText: Go ahead.
+  - speakerName: Dr.Elizabeth
+    subtitleText: For my research, I need to have a virus sample left in the field
+      laboratory near the checkpoint. If you can get there and get it for me, a COOL
+      CAR awaits you there! On which you can leave the danger zone.
+  - speakerName: Alex
+    subtitleText: "Ohhh Lord, that\u2019s the last thing I needed... Alright, there's
+      no choice anyway. A car is a car. Where is that damn lab located?"
+  - speakerName: Dr.Elizabeth
+    subtitleText: 'Bingo! '
+  - speakerName: Dr.Elizabeth
+    subtitleText: "It should be nearby. You need to pass through the ventilation
+      shaft \u2014 there will be a technical tunnel waiting for you right to the
+      field laboratory. "
+  - speakerName: Dr.Elizabeth
+    subtitleText: But I'm not sure about the technical condition of the hermetic
+      doors, so check everything there.
+  - speakerName: Alex
+    subtitleText: Alright, I'll get in touch near the hermetic doors.

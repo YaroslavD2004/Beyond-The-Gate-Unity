@@ -12,4 +12,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1298269a3b8fb7a4d86d25c9bf3504c5, type: 3}
   m_Name: 02_Hermetic_Doors
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
-  lines: []
+  lines:
+  - speakerName: Alex
+    subtitleText: "Okay, I\u2019m at the door\u2014it won\u2019t open."
+  - speakerName: Dr.Elizabeth
+    subtitleText: "Damn, I knew it! Check the fuse box on the left; maybe the power\u2019s
+      just out."
+  - speakerName: Alex
+    subtitleText: "I see it\u2014three fuses are missing."
+  - speakerName: Dr. Elizabeth
+    subtitleText: "Phew, thank God\u2014nothing serious, then. You just need to find
+      the fuses!"
+  - speakerName: 'Alex '
+    subtitleText: .....
+  - speakerName: Alex
+    subtitleText: Are you kidding me? "Just find them"!? Do these fuses grow on trees
+      or something? Where am I supposed to look!?
+  - speakerName: Dr. Elizabeth
+    subtitleText: "Oh, I\u2019m not sure myself, but\u2026 try looking around. Maybe
+      they\u2019re lying around somewhere\u2014check the parking lot or the little
+      shop, for instance."
+  - speakerName: Alex
+    subtitleText: "Great. Fine, whatever\u2014I\u2019ll go take a look around."

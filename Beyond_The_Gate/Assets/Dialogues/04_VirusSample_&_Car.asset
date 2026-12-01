@@ -12,4 +12,31 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1298269a3b8fb7a4d86d25c9bf3504c5, type: 3}
   m_Name: 04_VirusSample_&_Car
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
-  lines: []
+  lines:
+  - speakerName: Alex
+    subtitleText: "I\u2019m on-site. I see some tents and a strange trailer in the
+      middle."
+  - speakerName: Dr. Elizabeth
+    subtitleText: "You\u2019ve reached the right place\u2014you\u2019ve already got
+      your bearings! Look, the virus sample itself is inside that strange trailer,
+      which is actually a mobile laboratory. But the sample is locked in a safe."
+  - speakerName: Alex
+    subtitleText: "Got it. What\u2019s the code for the safe?"
+  - speakerName: Dr. Elizabeth
+    subtitleText: "Uh, well\u2026 I\u2019ve forgotten it. But it must be written
+      down somewhere\u2014I\u2019m sure of that. Check the tents; maybe the code
+      is jotted down somewhere in there."
+  - speakerName: Alex
+    subtitleText: "Some \"scientist\" you are\u2014a hole in your head where your
+      brain should be! What about the vehicle? Is it in working order?"
+  - speakerName: Dr. Elizabeth
+    subtitleText: "Hang on\u2026 I should have the maintenance records lying around
+      somewhere\u2026 Aha, found them!"
+  - speakerName: Dr. Elizabeth
+    subtitleText: "The vehicle at the checkpoint needs a bit of maintenance\u2014specifically,
+      a new battery and a refill using three canisters of gasoline. We should have
+      all of that somewhere on the lab grounds."
+  - speakerName: Alex
+    subtitleText: "So, you\u2019ve got the maintenance records, but the scrap of
+      paper with the code for your most \u201Cimportant item\u201D is missing\u2026
+      What a hopeless scientist. I\u2019ll get in touch once I\u2019ve finished everything."

@@ -12,4 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1298269a3b8fb7a4d86d25c9bf3504c5, type: 3}
   m_Name: 03_Fuses_Done
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
-  lines: []
+  lines:
+  - speakerName: Alex
+    subtitleText: Everything is ready, the doors have opened.
+  - speakerName: Dr.Elizabeth
+    subtitleText: "Great! Everything is going according to plan. Keep moving along
+      the tunnel, and you\u2019ll reach the laboratory. Once you get there, I\u2019ll
+      explain what to do next."

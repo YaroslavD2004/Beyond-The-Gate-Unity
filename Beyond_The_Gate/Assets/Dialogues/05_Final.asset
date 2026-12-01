@@ -12,4 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1298269a3b8fb7a4d86d25c9bf3504c5, type: 3}
   m_Name: 05_Final
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
-  lines: []
+  lines:
+  - speakerName: Alex
+    subtitleText: "Everything is ready. I\u2019ve secured the virus sample, and the
+      vehicle is up and running."
+  - speakerName: Dr. Elizabeth
+    subtitleText: "That\u2019s absolutely wonderful! Drive through the tunnel\u2014there
+      should be a pager in the vehicle. I\u2019ll send the coordinates for your destination
+      to it, and we\u2019ll meet there."
