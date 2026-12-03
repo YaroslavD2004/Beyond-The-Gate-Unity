@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e31e0ca13d4fb3b43b7df303921d3924
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 168424
+  packageName: FPS Map Props
+  packageVersion: 1.0
+  assetPath: Assets/FPS Map Props/Prefabs/Barrier/VehicleBarrier.prefab
+  uploadId: 367456

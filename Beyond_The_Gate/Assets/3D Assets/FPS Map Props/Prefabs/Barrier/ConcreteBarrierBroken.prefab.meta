@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e2f651531fdd149448a1fdc86c50416f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 168424
+  packageName: FPS Map Props
+  packageVersion: 1.0
+  assetPath: Assets/FPS Map Props/Prefabs/Barrier/ConcreteBarrierBroken.prefab
+  uploadId: 367456

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 76db8ebb78ac9204188e160de09dc318
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 168424
+  packageName: FPS Map Props
+  packageVersion: 1.0
+  assetPath: Assets/FPS Map Props/Prefabs/Barrier/CubeConcreteBarrier_LOD0.prefab
+  uploadId: 367456

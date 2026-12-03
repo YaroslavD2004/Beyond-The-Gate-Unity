@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7d375ee023d250a49974b61b2ace111b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 168424
+  packageName: FPS Map Props
+  packageVersion: 1.0
+  assetPath: Assets/FPS Map Props/Prefabs/Barrier/SmallConcreteBarrierDamaged_LOD0.prefab
+  uploadId: 367456

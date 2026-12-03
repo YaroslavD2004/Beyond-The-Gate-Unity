@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f5b1a65f09443b846bbeb1b7b5d2e5b7
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 168424
+  packageName: FPS Map Props
+  packageVersion: 1.0
+  assetPath: Assets/FPS Map Props/Prefabs/Barrier/Setups/BarrierCorner Variant.prefab
+  uploadId: 367456

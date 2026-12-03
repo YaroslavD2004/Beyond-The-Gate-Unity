@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d9ab5e2c09f40b84c980832395555718
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 168424
+  packageName: FPS Map Props
+  packageVersion: 1.0
+  assetPath: Assets/FPS Map Props/Prefabs/Barrier/DoNotCrossSide.prefab
+  uploadId: 367456

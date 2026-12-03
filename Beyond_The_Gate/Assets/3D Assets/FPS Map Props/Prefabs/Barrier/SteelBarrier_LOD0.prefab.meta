@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a7557d76c0731bb4da977ba11bd08ac5
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 168424
+  packageName: FPS Map Props
+  packageVersion: 1.0
+  assetPath: Assets/FPS Map Props/Prefabs/Barrier/SteelBarrier_LOD0.prefab
+  uploadId: 367456

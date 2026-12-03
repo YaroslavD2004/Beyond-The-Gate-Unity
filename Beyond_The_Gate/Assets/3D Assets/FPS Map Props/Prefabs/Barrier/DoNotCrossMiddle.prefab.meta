@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 91ff5a175b2c3e7488c9320a84197978
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 168424
+  packageName: FPS Map Props
+  packageVersion: 1.0
+  assetPath: Assets/FPS Map Props/Prefabs/Barrier/DoNotCrossMiddle.prefab
+  uploadId: 367456
