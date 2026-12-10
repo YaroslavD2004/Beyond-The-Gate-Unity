@@ -121,10 +121,18 @@ public class FinalDialogueEnding : MonoBehaviour
         }
 
         // 4. Load the next scene if its name is specified.
+        yield return new WaitForSeconds(0.5f);
+
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+
         if (!string.IsNullOrEmpty(nextSceneName))
         {
-            yield return new WaitForSeconds(0.5f);
             SceneManager.LoadScene(nextSceneName);
+        }
+        else
+        {
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         }
     }
 }
