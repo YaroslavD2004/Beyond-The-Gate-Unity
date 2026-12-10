@@ -79,15 +79,13 @@ public class QuestUIController : MonoBehaviour
 
         if (activeStage == QuestStage.FusesQuest)
         {
-            questText.text = $"<b>Objective:</b>\n" +
-                             $"• Fuses: {currentFuses}/{requiredFuses}";
+            questText.text = $" Fuses: {currentFuses}/{requiredFuses}";
         }
         else if (activeStage == QuestStage.CarRepairQuest)
         {
-            questText.text = $"<b>Objective:</b>\n" +
-                             $"• Fuel Cans: {currentFuelCans}/{requiredFuelCans}\n" +
-                             $"• Car Battery: {currentBatteries}/{requiredBatteries}\n" +
-                             $"• Virus Sample: {currentVirusSamples}/{requiredVirusSamples}";
+            questText.text = $" Fuel Cans: {currentFuelCans}/{requiredFuelCans}\n" +
+                             $" Car Battery: {currentBatteries}/{requiredBatteries}\n" +
+                             $" Virus Sample: {currentVirusSamples}/{requiredVirusSamples}";
         }
     }
 }
