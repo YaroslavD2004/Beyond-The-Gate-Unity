@@ -286,7 +286,8 @@ PrefabInstance:
       value: FPSMapProps
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 2502203975881118265, guid: 7a4d9284fb168c546b61d7abb0b85e50, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7a4d9284fb168c546b61d7abb0b85e50, type: 3}
@@ -6427,11 +6428,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 506255039017370076, guid: af005447edf603b45a08b28daee6684c, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.739999
+      value: -0.43560228
       objectReference: {fileID: 0}
     - target: {fileID: 506255039017370076, guid: af005447edf603b45a08b28daee6684c, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.672608
+      value: 0.9001393
       objectReference: {fileID: 0}
     - target: {fileID: 506255039017370076, guid: af005447edf603b45a08b28daee6684c, type: 3}
       propertyPath: m_LocalRotation.z
@@ -6443,11 +6444,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2523500256743600849, guid: af005447edf603b45a08b28daee6684c, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.4114343
+      value: -0.7217921
       objectReference: {fileID: 0}
     - target: {fileID: 2523500256743600849, guid: af005447edf603b45a08b28daee6684c, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.9114394
+      value: -0.69211
       objectReference: {fileID: 0}
     - target: {fileID: 2523500256743600849, guid: af005447edf603b45a08b28daee6684c, type: 3}
       propertyPath: m_LocalRotation.z
