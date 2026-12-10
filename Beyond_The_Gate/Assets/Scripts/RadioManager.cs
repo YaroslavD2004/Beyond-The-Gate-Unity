@@ -1,11 +1,26 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Events;
 using TMPro;
 using System.Collections;
 using System.Collections.Generic;
 
-public class  RadioManager : MonoBehaviour
+public class RadioManager : MonoBehaviour
 {
+    [System.Serializable]
+    public class DialogueEndHook
+    {
+        public DialogueSequence targetDialogue;
+        public UnityEvent onDialogueCompleted;
+    }
+
+    private struct QueuedLine
+    {
+        public DialogueLine line;
+        public DialogueSequence ownerSequence;
+        public bool isLastLineInSequence;
+    }
+
     public static RadioManager Instance { get; private set; }
 
     [Header("UI Settings")]
@@ -17,8 +32,11 @@ public class  RadioManager : MonoBehaviour
     [SerializeField] private AudioSource radioAudioSource;
     [SerializeField] private AudioClip radioSwitchSfx;
 
+    [Header("Events following the conclusion of specific dialogues")]
+    [SerializeField] private List<DialogueEndHook> dialogueEndHooks = new List<DialogueEndHook>();
+
     private bool hasRadio = false;
-    private Queue<DialogueLine> lineQueue = new Queue<DialogueLine>();
+    private Queue<QueuedLine> lineQueue = new Queue<QueuedLine>();
     private bool isPlaying = false;
 
     private void Awake()
@@ -44,9 +62,14 @@ public class  RadioManager : MonoBehaviour
     {
         if (!hasRadio || sequence == null || sequence.lines.Length == 0) return;
 
-        foreach (DialogueLine line in sequence.lines)
+        for (int i = 0; i < sequence.lines.Length; i++)
         {
-            lineQueue.Enqueue(line);
+            lineQueue.Enqueue(new QueuedLine
+            {
+                line = sequence.lines[i],
+                ownerSequence = sequence,
+                isLastLineInSequence = (i == sequence.lines.Length - 1)
+            });
         }
 
         if (!isPlaying)
@@ -64,7 +87,8 @@ public class  RadioManager : MonoBehaviour
 
         while (lineQueue.Count > 0)
         {
-            DialogueLine currentLine = lineQueue.Dequeue();
+            QueuedLine currentItem = lineQueue.Dequeue();
+            DialogueLine currentLine = currentItem.line;
 
             // Play a hissing sound when switching to a new line of dialogue
             if (radioAudioSource != null && radioSwitchSfx != null)
@@ -111,11 +135,28 @@ public class  RadioManager : MonoBehaviour
 
             // The dialogue line remains on the screen until the player presses the LMB
             yield return new WaitUntil(() => Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame);
+
+            // If this was the last line of this dialogue, trigger the bound event. (Objective)
+            if (currentItem.isLastLineInSequence && currentItem.ownerSequence != null)
+            {
+                TriggerCompletionHooks(currentItem.ownerSequence);
+            }
         }
 
         if (subtitlePanel != null)
             subtitlePanel.SetActive(false);
 
         isPlaying = false;
+    }
+
+    private void TriggerCompletionHooks(DialogueSequence completedSequence)
+    {
+        foreach (DialogueEndHook hook in dialogueEndHooks)
+        {
+            if (hook.targetDialogue == completedSequence)
+            {
+                hook.onDialogueCompleted?.Invoke();
+            }
+        }
     }
 }
